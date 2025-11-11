@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat UI",
+  "description": "A minimal and visually appealing chat interface that connects to the Gemini API for streaming responses. It features a responsive design, a typing indicator, and a clean conversation view.",
+  "requestFramePermissions": []
+}
